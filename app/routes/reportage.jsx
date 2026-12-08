@@ -239,6 +239,12 @@ export default function Reportage() {
               <span>{reportage.fixeur}</span>
             </div>
           ) : null}
+          {reportage.monteur ? (
+            <div className={styles.equipe}>
+              <span>Monteur</span>
+              <span>{reportage.monteur}</span>
+            </div>
+          ) : null}
         </Reveal>
 
         <Reveal className={styles.fiche} y={24} delay={0.08}>

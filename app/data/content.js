@@ -51,6 +51,36 @@ export const navigation = [
  */
 export const reportages = [
   {
+    slug: "sous-les-paves-parisiens",
+    titre: "Sous les pavés parisiens",
+    lieu: "Paris, France",
+    date: "décembre 2026",
+    mois: "12/26",
+    genre: "Reportage",
+    role: "JRI dans la séquence « égouts »",
+    cameras: ["Sony Alpha 7S III"],
+    client: "",
+    equipe: "Nathalie Pellerin, Antoine Santos, Nesma Guiguen, Elisa Vaudelet, Nicolas Lantenois et Théodore Donguy",
+    monteur: "Jean-François Laidin",
+    image: "/photos/paris-sous-les-paves.jpg",
+    youtubeEmbed: "https://www.youtube-nocookie.com/embed/9Ijf93NmHc8?rel=0",
+    source: "https://www.youtube.com/watch?v=9Ijf93NmHc8",
+    sourceLabel: "Voir le reportage sur YouTube",
+    sourceSousLecteur: true,
+    accueil: false,
+    galerie: [
+      "/photos/paris-sous-les-paves-024.jpg",
+      "/photos/paris-sous-les-paves-033.jpg",
+      "/photos/paris-sous-les-paves-216.jpg",
+      "/photos/paris-sous-les-paves-234.jpg",
+      "/photos/paris-sous-les-paves-102.jpg",
+      "/photos/paris-sous-les-paves-134.jpg"
+    ],
+    resume: "Sous les pavés parisiens courent plusieurs milliers de kilomètres de tunnels et de galeries. Les uns servent aux métros, les autres à notre réseau d’eau potable et aux égouts. D’autres ont également accueilli pendant des siècles les morts de la capitale. Des travailleurs ont choisi de vivre dans cette obscurité. Cinq mètres sous le trottoir, ils évoluent en milieu hostile. Sous terre, les risques sont grands : chutes, mais aussi asphyxie ou noyade. Seule la lumière des lampes frontales leur permet d’avancer. Il leur arrive de croiser aussi des cataphiles qui explorent clandestinement les anciennes carrières et des conducteurs de métro qui parcourent les tunnels de la capitale.",
+    chapeau: "Sous les pavés parisiens, des travailleurs avancent dans les tunnels, les égouts et les anciennes carrières de la capitale.",
+    parution: "Reportage"
+  },
+  {
     "slug": "albanie-revolution-flamants-roses",
     "titre": "Albanie : la révolution des flamants roses",
     "lieu": "Albanie : Tirana, Zvërnec et l'île de Sazan",
