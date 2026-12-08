@@ -63,7 +63,7 @@ export const reportages = [
     equipe: "Nathalie Pellerin, Antoine Santos, Nesma Guiguen, Elisa Vaudelet, Nicolas Lantenois et Théodore Donguy",
     monteur: "Jean-François Laidin",
     image: "/photos/paris-sous-les-paves.jpg",
-    youtubeEmbed: "https://www.youtube-nocookie.com/embed/9Ijf93NmHc8?rel=0",
+    youtubeEmbed: "https://www.youtube-nocookie.com/embed/9Ijf93NmHc8?rel=0&cc_load_policy=0",
     source: "https://www.youtube.com/watch?v=9Ijf93NmHc8",
     sourceLabel: "Voir le reportage sur YouTube",
     sourceSousLecteur: true,
